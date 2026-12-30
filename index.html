@@ -1,0 +1,2623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ARB Salon - Luxury Manicure and Pedicure Services.">
+<title>ARB Salon | Beauty at Your Fingertips</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+/* =========================================
+   ARB SALON - COMPLETE WEBSITE
+   Aesthetic Manicure & Pedicure
+========================================= */
+
+:root {
+    --pink: #d9a5a5;
+    --light-pink: #f8e9e8;
+    --soft-pink: #fdf5f3;
+    --dark: #453332;
+    --brown: #765c56;
+    --cream: #fffaf6;
+    --white: #ffffff;
+    --gold: #c5a16d;
+    --grey: #817b78;
+    --shadow: 0 8px 30px rgba(80,50,40,0.08);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: var(--cream);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: var(--pink);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin: 12px 0;
+    font-weight: 500;
+}
+
+.section-heading p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--dark);
+    color: white;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--pink);
+    transform: translateY(-3px);
+}
+
+.btn-light {
+    background: white;
+    color: var(--dark);
+}
+
+/* =========================================
+   TOP BAR
+========================================= */
+
+.topbar {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,250,246,0.97);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-text h2 {
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.logo-text small {
+    color: var(--pink);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+.nav-links .nav-book {
+    background: var(--pink);
+    padding: 13px 20px;
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 23px;
+    background: none;
+    border: none;
+    color: var(--dark);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg,rgba(35,20,20,.65),rgba(35,20,20,.10)),
+    url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=2000&q=85');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content span {
+    letter-spacing: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-size: clamp(45px,7vw,76px);
+    line-height: 1.15;
+    margin: 22px 0;
+    font-weight: 500;
+}
+
+.hero-content h1 em {
+    color: #f2c5c5;
+}
+
+.hero-content p {
+    font-size: 15px;
+    line-height: 2;
+    max-width: 500px;
+    margin-bottom: 30px;
+    color: #f6eeee;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.intro-images {
+    position: relative;
+}
+
+.intro-images img {
+    height: 490px;
+    border-radius: 3px;
+}
+
+.intro-small {
+    position: absolute;
+    width: 190px;
+    height: 220px;
+    right: -25px;
+    bottom: -35px;
+    border: 8px solid var(--cream);
+}
+
+.intro-content span {
+    color: var(--pink);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.intro-content h2 {
+    font-size: 43px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.intro-content p {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--grey);
+    margin-bottom: 25px;
+}
+
+.intro-feature {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.intro-feature i {
+    color: var(--pink);
+    font-size: 22px;
+}
+
+.intro-feature h4 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.intro-feature small {
+    color: var(--grey);
+}
+
+/* =========================================
+   CATEGORY BANNER
+========================================= */
+
+.category-section {
+    background: var(--soft-pink);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+.category-card {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.category-card img {
+    height: 100%;
+    transition: transform .6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.07);
+}
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent,rgba(30,15,15,.75));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    color: white;
+}
+
+.category-overlay h3 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.category-overlay p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.service-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 13px 28px;
+    border: 1px solid var(--pink);
+    color: var(--brown);
+    background: transparent;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 11px;
+    transition: var(--transition);
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+    background: var(--pink);
+    color: white;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-image {
+    height: 245px;
+    overflow: hidden;
+    position: relative;
+}
+
+.service-image img {
+    height: 100%;
+    transition: .5s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
+.service-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    padding: 8px 13px;
+    color: var(--brown);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.service-info {
+    padding: 22px;
+}
+
+.service-info h3 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.service-info p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 48px;
+}
+
+.service-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f0e9e5;
+    margin-top: 18px;
+    padding-top: 18px;
+}
+
+.price {
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    color: var(--brown);
+}
+
+.book-link {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* =========================================
+   FEATURED MANICURE
+========================================= */
+
+.featured {
+    background: var(--soft-pink);
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.featured-card {
+    background: white;
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.featured-card img {
+    height: 280px;
+}
+
+.featured-card h3 {
+    margin: 20px 0 8px;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.featured-card p {
+    font-size: 12px;
+    color: var(--grey);
+    padding: 0 20px;
+    line-height: 1.8;
+}
+
+.featured-card strong {
+    display: block;
+    color: var(--pink);
+    margin: 15px 0;
+}
+
+/* =========================================
+   PRICE MENU
+========================================= */
+
+.price-section {
+    background: white;
+}
+
+.price-wrapper {
+    max-width: 850px;
+    margin: auto;
+    background: var(--cream);
+    padding: 45px;
+}
+
+.price-category {
+    margin-bottom: 35px;
+}
+
+.price-category h3 {
+    font-size: 25px;
+    font-weight: 500;
+    border-bottom: 1px solid var(--pink);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px dashed #dfd1ca;
+    gap: 15px;
+}
+
+.price-row span:first-child {
+    font-size: 13px;
+}
+
+.price-row span:last-child {
+    color: var(--brown);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =========================================
+   NAIL ART GALLERY
+========================================= */
+
+.gallery {
+    background: var(--soft-pink);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    height: 280px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   WHY CHOOSE US
+========================================= */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.why-card {
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid #f0e5df;
+    transition: var(--transition);
+}
+
+.why-card:hover {
+    background: var(--soft-pink);
+    border-color: var(--pink);
+}
+
+.why-card i {
+    font-size: 30px;
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+.why-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.why-card p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   BOOKING SECTION
+========================================= */
+
+.booking {
+    background:
+    linear-gradient(rgba(55,35,35,.78),rgba(55,35,35,.78)),
+    url('https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.booking-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.booking-content h2 {
+    font-size: 45px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.booking-content p {
+    line-height: 1.9;
+    color: #eee0dc;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   BOOKING FORM
+========================================= */
+
+.form-section {
+    background: white;
+}
+
+.booking-form {
+    max-width: 750px;
+    margin: auto;
+    background: var(--cream);
+    padding: 40px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: var(--brown);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8dcd5;
+    background: white;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--pink);
+}
+
+.form-group textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1/-1;
+}
+
+.form-submit {
+    width: 100%;
+}
+
+/* =========================================
+   PAYMENT SECTION
+========================================= */
+
+.payment-section {
+    background: var(--soft-pink);
+}
+
+.payment-card {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    padding: 45px 30px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.payment-card i {
+    font-size: 40px;
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+.payment-card h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.payment-card p {
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.payment-number {
+    font-size: 30px;
+    color: var(--brown);
+    font-family: 'Playfair Display',serif;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.payment-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================
+   TESTIMONIALS
+========================================= */
+
+.testimonials {
+    background: white;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: var(--cream);
+    padding: 30px;
+    text-align: center;
+}
+
+.testimonial-card .stars {
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.faq-section {
+    background: var(--soft-pink);
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    margin-bottom: 12px;
+}
+
+.faq-question {
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: var(--grey);
+    line-height: 1.9;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.contact-detail {
+    display: flex;
+    gap: 15px;
+    margin: 22px 0;
+    align-items: center;
+}
+
+.contact-detail i {
+    background: var(--light-pink);
+    color: var(--brown);
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.contact-detail h4 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contact-detail small {
+    color: var(--grey);
+}
+
+.contact-image img {
+    height: 420px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: #3e2c2a;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-logo {
+    font-size: 30px;
+    font-family: 'Playfair Display',serif;
+    letter-spacing: 3px;
+}
+
+.footer-col h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.footer-col p {
+    font-size: 12px;
+    color: #d4c3bf;
+    line-height: 2;
+}
+
+.footer-col a {
+    display: block;
+    font-size: 12px;
+    color: #d4c3bf;
+    margin: 13px 0;
+    transition: var(--transition);
+}
+
+.footer-col a:hover {
+    color: var(--pink);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    width: 37px;
+    height: 37px;
+    border: 1px solid #a58b84;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    border-top: 1px solid #66504c;
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    color: #c5b4ae;
+    font-size: 11px;
+}
+
+/* =========================================
+   FLOATING WHATSAPP
+========================================= */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #25d366;
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* =========================================
+   SCROLL TO TOP
+========================================= */
+
+.scroll-top {
+    position: fixed;
+    left: 25px;
+    bottom: 25px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: var(--dark);
+    color: white;
+    display: none;
+    z-index: 999;
+}
+
+/* =========================================
+   IMAGE LIGHTBOX
+========================================= */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 800px;
+    max-height: 85vh;
+    width: auto;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width:1000px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px) {
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 30px;
+        gap: 0;
+        display: none;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links a {
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-links .nav-book {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .intro,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .intro-images img {
+        height: 350px;
+    }
+
+    .intro-small {
+        width: 130px;
+        height: 160px;
+        right: 0;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 330px;
+    }
+
+    .featured-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .gallery-item {
+        height: 220px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .booking-content h2 {
+        font-size: 35px;
+    }
+}
+
+@media(max-width:480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .why-card {
+        padding: 20px 10px;
+    }
+
+    .why-card h3 {
+        font-size: 16px;
+    }
+
+    .price-wrapper {
+        padding: 20px;
+    }
+
+    .booking-form {
+        padding: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-number {
+        font-size: 24px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    ✨ YOUR BEAUTY, OUR PASSION | WELCOME TO ARB SALON ✨
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=150&q=80" alt="ARB Salon logo">
+            <div class="logo-text">
+                <h2>ARB Salon</h2>
+                <small>NAIL BEAUTY STUDIO</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#prices">Prices</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking" class="nav-book">Book Appointment</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <span>Welcome to ARB Salon</span>
+
+            <h1>
+                Beautiful Nails.<br>
+                <em>Beautiful You.</em>
+            </h1>
+
+            <p>
+                Discover the art of beautiful nails with our luxurious
+                manicure and pedicure treatments. Relax, refresh and
+                let your beauty shine from fingertips to toes.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="btn">Explore Services</a>
+                <a href="#booking" class="btn btn-light">Book Now</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container intro">
+
+        <div class="intro-images">
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85" alt="Beautiful manicure">
+            <img class="intro-small" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=500&q=85" alt="Nail art">
+        </div>
+
+        <div class="intro-content">
+            <span>ABOUT OUR SALON</span>
+
+            <h2>Where Self-Care Meets Elegance</h2>
+
+            <p>
+                At ARB Salon, we believe that beautiful nails are more
+                than just a beauty statement. They are a reflection of
+                confidence, creativity and self-love.
+            </p>
+
+            <p>
+                Our manicure and pedicure services are designed to give
+                your hands and feet the attention they deserve. From
+                classic nail care to elegant nail extensions, we make
+                every visit a relaxing experience.
+            </p>
+
+            <div class="intro-feature">
+                <i class="fas fa-spa"></i>
+                <div>
+                    <h4>Relaxing Experience</h4>
+                    <small>Enjoy your own little self-care moment.</small>
+                </div>
+            </div>
+
+            <div class="intro-feature">
+                <i class="fas fa-gem"></i>
+                <div>
+                    <h4>Beautiful Nail Designs</h4>
+                    <small>Elegant styles for every occasion.</small>
+                </div>
+            </div>
+
+            <a href="#booking" class="btn">Discover More</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section category-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR SPECIALTIES</span>
+            <h2>Beauty From Head to Toe</h2>
+            <p>Give your hands and feet the care they deserve.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="Manicure services">
+                <div class="category-overlay">
+                    <h3>Manicure</h3>
+                    <p>Beautiful nails, soft hands and stunning designs.</p>
+                    <a href="#services" class="btn btn-light">Explore Manicure</a>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=85" alt="Pedicure services">
+                <div class="category-overlay">
+                    <h3>Pedicure</h3>
+                    <p>Relaxing foot care for soft and beautiful feet.</p>
+                    <a href="#services" class="btn btn-light">Explore Pedicure</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>WHAT WE OFFER</span>
+            <h2>Our Beauty Services</h2>
+            <p>Find your perfect nail treatment at ARB Salon.</p>
+        </div>
+
+        <div class="service-tabs">
+            <button class="tab-btn active" data-filter="all">All Services</button>
+            <button class="tab-btn" data-filter="manicure">Manicure</button>
+            <button class="tab-btn" data-filter="pedicure">Pedicure</button>
+        </div>
+
+        <div class="service-grid">
+
+            <!-- MANICURE 1 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85" alt="Cuticle oil treatment">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Cuticle Oil Treatment</h3>
+                    <p>Nourishing cuticle oil treatment to hydrate dry cuticles and keep your nails healthy.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 350</span>
+                        <a href="#booking" class="book-link" data-service="Cuticle Oil Treatment">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANICURE 2 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Press on nails">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Press-On Nails</h3>
+                    <p>Stylish, ready-to-wear nail extensions with beautiful shapes, colours and designs.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 1,200</span>
+                        <a href="#booking" class="book-link" data-service="Press-On Nails">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANICURE 3 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85" alt="Acrylic nails">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Acrylic Nails</h3>
+                    <p>Beautiful and durable nail extensions with your favourite shapes and finishes.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 2,500</span>
+                        <a href="#booking" class="book-link" data-service="Acrylic Nails">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANICURE 4 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85" alt="Gel nails">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Gel Nails</h3>
+                    <p>Glossy, elegant gel polish for a beautiful and long-lasting manicure.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 1,500</span>
+                        <a href="#booking" class="book-link" data-service="Gel Nails">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANICURE 5 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=700&q=85" alt="Classic manicure">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Classic Manicure</h3>
+                    <p>Nail shaping, cuticle care, gentle hand care and beautiful nail finishing.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 700</span>
+                        <a href="#booking" class="book-link" data-service="Classic Manicure">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANICURE 6 -->
+            <div class="service-card" data-category="manicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Nail art">
+                    <span class="service-tag">Manicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Custom Nail Art</h3>
+                    <p>Creative nail art with elegant patterns, glitter, French tips and unique designs.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 500+</span>
+                        <a href="#booking" class="book-link" data-service="Custom Nail Art">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 1 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=85" alt="Nail trimming">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Nail Trimming & Shaping</h3>
+                    <p>Professional toenail trimming and shaping for neat, clean and comfortable nails.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 350</span>
+                        <a href="#booking" class="book-link" data-service="Nail Trimming and Shaping">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 2 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=85" alt="Foot exfoliation">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Light Exfoliation</h3>
+                    <p>Gentle exfoliation to remove surface dead skin and leave your feet feeling refreshed.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 500</span>
+                        <a href="#booking" class="book-link" data-service="Light Exfoliation">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 3 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=700&q=85" alt="Lotion massage">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Lotion Massage</h3>
+                    <p>Relaxing foot massage with moisturising lotion to soften and nourish your skin.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 600</span>
+                        <a href="#booking" class="book-link" data-service="Lotion Massage">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 4 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=700&q=85" alt="Foot soak">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Relaxing Foot Soak</h3>
+                    <p>A refreshing warm foot soak to relax your feet before your pedicure treatment.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 450</span>
+                        <a href="#booking" class="book-link" data-service="Relaxing Foot Soak">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 5 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=85" alt="Classic pedicure">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Classic Pedicure</h3>
+                    <p>A complete foot care treatment with trimming, shaping, exfoliation and moisturising.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 1,000</span>
+                        <a href="#booking" class="book-link" data-service="Classic Pedicure">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDICURE 6 -->
+            <div class="service-card" data-category="pedicure">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=700&q=85" alt="Luxury pedicure">
+                    <span class="service-tag">Pedicure</span>
+                </div>
+                <div class="service-info">
+                    <h3>Luxury Pedicure</h3>
+                    <p>A pampering foot care experience with soak, exfoliation, massage and nail care.</p>
+                    <div class="service-bottom">
+                        <span class="price">NPR 1,800</span>
+                        <a href="#booking" class="book-link" data-service="Luxury Pedicure">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED -->
+<section class="section featured">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR FAVOURITES</span>
+            <h2>Popular Nail Treatments</h2>
+            <p>Some of our most-loved beauty experiences.</p>
+        </div>
+
+        <div class="featured-grid">
+
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Elegant press on nails">
+                <h3>Press-On Collection</h3>
+                <p>Beautiful nails that make every moment special.</p>
+                <strong>Starting at NPR 1,200</strong>
+                <a href="#booking" class="btn">Book This</a>
+            </div>
+
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85" alt="Acrylic extensions">
+                <h3>Acrylic Elegance</h3>
+                <p>Gorgeous extensions with your favourite nail shape.</p>
+                <strong>Starting at NPR 2,500</strong>
+                <a href="#booking" class="btn">Book This</a>
+            </div>
+
+            <div class="featured-card">
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=85" alt="Luxury pedicure">
+                <h3>Luxury Foot Care</h3>
+                <p>A little relaxation and care for your beautiful feet.</p>
+                <strong>Starting at NPR 1,800</strong>
+                <a href="#booking" class="btn">Book This</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRICE LIST -->
+<section class="section price-section" id="prices">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>TRANSPARENT PRICING</span>
+            <h2>Our Service Menu</h2>
+            <p>Beauty and self-care at affordable prices.</p>
+        </div>
+
+        <div class="price-wrapper">
+
+            <div class="price-category">
+                <h3><i class="fas fa-hand-sparkles"></i> Manicure Services</h3>
+
+                <div class="price-row">
+                    <span>Cuticle Oil Treatment</span>
+                    <span>NPR 350</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Press-On Nails</span>
+                    <span>NPR 1,200</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Acrylic Nails</span>
+                    <span>NPR 2,500</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Gel Nails</span>
+                    <span>NPR 1,500</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Classic Manicure</span>
+                    <span>NPR 700</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Custom Nail Art</span>
+                    <span>NPR 500+</span>
+                </div>
+            </div>
+
+            <div class="price-category">
+                <h3><i class="fas fa-spa"></i> Pedicure Services</h3>
+
+                <div class="price-row">
+                    <span>Nail Trimming & Shaping</span>
+                    <span>NPR 350</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Light Exfoliation</span>
+                    <span>NPR 500</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Lotion Massage</span>
+                    <span>NPR 600</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Relaxing Foot Soak</span>
+                    <span>NPR 450</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Classic Pedicure</span>
+                    <span>NPR 1,000</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Luxury Pedicure</span>
+                    <span>NPR 1,800</span>
+                </div>
+            </div>
+
+            <p style="font-size:11px;color:#817b78;line-height:1.8;">
+                * Prices are indicative and may vary depending on nail length,
+                design complexity and additional treatments. Please confirm
+                the final price before your appointment.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR NAIL ART</span>
+            <h2>A Little Inspiration</h2>
+            <p>Explore beautiful nail styles and elegant designs.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=85" alt="Pink manicure">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=85" alt="Nail extensions">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=600&q=85" alt="Beautiful gel nails">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=600&q=85" alt="Nail art">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=85" alt="Pedicure treatment">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=85" alt="Spa treatment">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=85" alt="Foot massage">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=85" alt="Relaxing spa">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>THE ARB EXPERIENCE</span>
+            <h2>Why Choose ARB Salon?</h2>
+            <p>Because you deserve the best care and attention.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <i class="fas fa-heart"></i>
+                <h3>Personal Care</h3>
+                <p>Every treatment is designed around your comfort and preferences.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-star"></i>
+                <h3>Beautiful Designs</h3>
+                <p>Discover elegant and creative nail designs for every occasion.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-spa"></i>
+                <h3>Relaxing Space</h3>
+                <p>Enjoy a peaceful and relaxing self-care experience.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Hygiene First</h3>
+                <p>We prioritise clean tools and hygienic treatment practices.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING BANNER -->
+<section class="section booking" id="booking">
+    <div class="container">
+        <div class="booking-content">
+
+            <span>YOUR SELF-CARE MOMENT</span>
+
+            <h2>It's Time to Treat Yourself</h2>
+
+            <p>
+                Beautiful nails are just one appointment away.
+                Book your manicure or pedicure session with ARB Salon
+                and enjoy a little luxury.
+            </p>
+
+            <a href="#booking-form" class="btn btn-light">Reserve Your Appointment</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="section form-section" id="booking-form">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>MAKE AN APPOINTMENT</span>
+            <h2>Book Your Visit</h2>
+            <p>Fill in the details and send your appointment request.</p>
+        </div>
+
+        <form class="booking-form" id="appointmentForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text" id="customerName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number *</label>
+                    <input type="tel" id="customerPhone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Choose Service *</label>
+                    <select id="serviceType" required>
+                        <option value="">Select a service</option>
+                        <optgroup label="Manicure">
+                            <option>Cuticle Oil Treatment</option>
+                            <option>Press-On Nails</option>
+                            <option>Acrylic Nails</option>
+                            <option>Gel Nails</option>
+                            <option>Classic Manicure</option>
+                            <option>Custom Nail Art</option>
+                        </optgroup>
+                        <optgroup label="Pedicure">
+                            <option>Nail Trimming and Shaping</option>
+                            <option>Light Exfoliation</option>
+                            <option>Lotion Massage</option>
+                            <option>Relaxing Foot Soak</option>
+                            <option>Classic Pedicure</option>
+                            <option>Luxury Pedicure</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentDate">Preferred Date *</label>
+                    <input type="date" id="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentTime">Preferred Time *</label>
+                    <select id="appointmentTime" required>
+                        <option value="">Choose time</option>
+                        <option>10:00 AM</option>
+                        <option>11:00 AM</option>
+                        <option>12:00 PM</option>
+                        <option>01:00 PM</option>
+                        <option>02:00 PM</option>
+                        <option>03:00 PM</option>
+                        <option>04:00 PM</option>
+                        <option>05:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="nailStyle">Preferred Nail Style</label>
+                    <select id="nailStyle">
+                        <option>Not Sure Yet</option>
+                        <option>French Tips</option>
+                        <option>Classic Nude</option>
+                        <option>Pink & Elegant</option>
+                        <option>Glitter Nails</option>
+                        <option>Floral Nail Art</option>
+                        <option>Minimalist</option>
+                        <option>Custom Design</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="message">Additional Notes</label>
+                    <textarea id="message" placeholder="Tell us about your preferred design or any special requests..."></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn form-submit">
+                <i class="fab fa-whatsapp"></i> Send Booking Request
+            </button>
+
+        </form>
+    </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="section payment-section" id="payment">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>PAYMENT INFORMATION</span>
+            <h2>Easy & Convenient Payments</h2>
+            <p>Contact ARB Salon for payment instructions and confirmation.</p>
+        </div>
+
+        <div class="payment-card">
+
+            <i class="fas fa-wallet"></i>
+
+            <h3>Make Your Payment</h3>
+
+            <p>
+                For appointment payments and payment-related enquiries,
+                please contact us using the number below.
+            </p>
+
+            <div class="payment-number">
+                9878766534
+            </div>
+
+            <p>
+                Please confirm the payment method and amount with
+                ARB Salon before transferring money.
+            </p>
+
+            <div class="payment-buttons">
+                <a href="tel:9878766534" class="btn">
+                    <i class="fas fa-phone"></i> Call Us
+                </a>
+
+                <a href="https://wa.me/9779878766534?text=Hello%20ARB%20Salon%2C%20I%20would%20like%20payment%20information." target="_blank" class="btn">
+                    <i class="fab fa-whatsapp"></i> Payment Enquiry
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>LOVE NOTES</span>
+            <h2>What Makes Us Special</h2>
+            <p>Our goal is to make every salon visit memorable.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Beautiful nails begin with a little love and care.
+                    We aim to make every visit a special experience."
+                </p>
+                <h4>ARB Salon Experience</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "From elegant nail designs to relaxing foot care,
+                    every little detail matters to us."
+                </p>
+                <h4>Beauty & Self-Care</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Your comfort, happiness and beautiful nails
+                    are always at the heart of what we do."
+                </p>
+                <h4>With Love, ARB Salon</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>GOT QUESTIONS?</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know before your visit.</p>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is included in a classic manicure?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    A classic manicure includes nail trimming, shaping,
+                    basic cuticle care and a neat nail finish.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How long do acrylic nails last?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Acrylic nails can last several weeks with proper
+                    maintenance. Refill appointments may be required
+                    as your natural nails grow.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is the difference between gel and acrylic nails?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Gel nails generally use gel polish cured under a
+                    special lamp, while acrylic nails use a combination
+                    of liquid and powder to create extensions.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do I need to book an appointment?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    We recommend booking in advance so that we can
+                    arrange your preferred service and time.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Can I bring my own nail design?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Absolutely! You can share your preferred nail
+                    inspiration or design when booking your appointment.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How can I make a payment?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Contact us at 9878766534 to confirm the available
+                    payment method and payment instructions.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+
+            <span style="color:var(--pink);letter-spacing:3px;font-size:12px;">
+                GET IN TOUCH
+            </span>
+
+            <h3>Let's Make Your Nails Beautiful</h3>
+
+            <p>
+                Have questions about our manicure and pedicure services?
+                Want to book an appointment or enquire about payments?
+                We would love to hear from you.
+            </p>
+
+            <div class="contact-detail">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h4>Phone Number</h4>
+                    <small>9878766534</small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                    <h4>WhatsApp</h4>
+                    <small>
+                        <a href="https://wa.me/9779878766534" target="_blank">
+                            Chat With ARB Salon
+                        </a>
+                    </small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fas fa-credit-card"></i>
+                <div>
+                    <h4>Payment Enquiries</h4>
+                    <small>Contact us at 9878766534</small>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h4>Appointment Hours</h4>
+                    <small>Contact us to confirm availability.</small>
+                </div>
+            </div>
+
+            <a href="https://wa.me/9779878766534" target="_blank" class="btn">
+                Contact Us Now
+            </a>
+
+        </div>
+
+        <div class="contact-image">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="ARB Salon nail beauty">
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-col">
+                <div class="footer-logo">ARB Salon</div>
+
+                <p>
+                    A little place for beauty, elegance and self-care.
+                    Making your hands and feet feel beautiful, one
+                    treatment at a time.
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/9779878766534" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Our Services</a>
+                <a href="#prices">Price List</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <a href="#services">Manicure</a>
+                <a href="#services">Pedicure</a>
+                <a href="#services">Acrylic Nails</a>
+                <a href="#services">Gel Nails</a>
+                <a href="#services">Nail Art</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Phone: 9878766534</p>
+                <p>Payments: 9878766534</p>
+                <a href="tel:9878766534">Call Now</a>
+                <a href="https://wa.me/9779878766534" target="_blank">WhatsApp Us</a>
+                <a href="#booking">Book Appointment</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 ARB Salon. All Rights Reserved.
+            <br><br>
+            Made with ♡ for beautiful nails.
+        </div>
+
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/9779878766534?text=Hello%20ARB%20Salon%2C%20I%20would%20like%20to%20know%20about%20your%20services."
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="WhatsApp ARB Salon">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img src="" alt="Enlarged nail design">
+</div>
+
+<!-- =========================================
+     JAVASCRIPT + JQUERY
+========================================= -->
+
+<script>
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+$(document).ready(function() {
+
+    $('.menu-toggle').click(function() {
+        $('.nav-links').slideToggle(300);
+
+        let icon = $(this).find('i');
+
+        icon.toggleClass('fa-bars fa-times');
+    });
+
+    $('.nav-links a').click(function() {
+        if ($(window).width() <= 768) {
+            $('.nav-links').slideUp(200);
+            $('.menu-toggle i')
+                .removeClass('fa-times')
+                .addClass('fa-bars');
+        }
+    });
+
+});
+
+/* =========================================
+   SERVICE CATEGORY FILTER
+========================================= */
+
+$(document).ready(function() {
+
+    $('.tab-btn').click(function() {
+
+        $('.tab-btn').removeClass('active');
+
+        $(this).addClass('active');
+
+        let filter = $(this).attr('data-filter');
+
+        if (filter === 'all') {
+
+            $('.service-card').fadeIn(300);
+
+        } else {
+
+            $('.service-card').hide();
+
+            $('.service-card[data-category="' + filter + '"]')
+                .fadeIn(300);
+
+        }
+
+    });
+
+});
+
+/* =========================================
+   FAQ ACCORDION
+========================================= */
+
+$(document).ready(function() {
+
+    $('.faq-question').click(function() {
+
+        let answer = $(this).next('.faq-answer');
+
+        $('.faq-answer').not(answer).slideUp();
+
+        $('.faq-question i')
+            .removeClass('fa-minus')
+            .addClass('fa-plus');
+
+        answer.slideToggle(300);
+
+        let icon = $(this).find('i');
+
+        if (answer.is(':visible')) {
+            icon.removeClass('fa-plus').addClass('fa-minus');
+        } else {
+            icon.removeClass('fa-minus').addClass('fa-plus');
+        }
+
+    });
+
+});
+
+/* =========================================
+   BOOKING DATE VALIDATION
+========================================= */
+
+$(document).ready(function() {
+
+    let today = new Date();
+
+    let year = today.getFullYear();
+
+    let month = String(today.getMonth() + 1).padStart(2, '0');
+
+    let day = String(today.getDate()).padStart(2, '0');
+
+    let minimumDate = year + '-' + month + '-' + day;
+
+    $('#appointmentDate').attr('min', minimumDate);
+
+});
+
+/* =========================================
+   SELECT SERVICE FROM SERVICE CARD
+========================================= */
+
+$(document).ready(function() {
+
+    $('.book-link').click(function() {
+
+        let selectedService = $(this).attr('data-service');
+
+        if (selectedService) {
+
+            $('#serviceType').val(selectedService);
+
+        }
+
+    });
+
+});
+
+/* =========================================
+   BOOKING FORM WHATSAPP INTEGRATION
+========================================= */
+
+$(document).ready(function() {
+
+    $('#appointmentForm').submit(function(event) {
+
+        event.preventDefault();
+
+        let name = $('#customerName').val().trim();
+
+        let phone = $('#customerPhone').val().trim();
+
+        let service = $('#serviceType').val();
+
+        let date = $('#appointmentDate').val();
+
+        let time = $('#appointmentTime').val();
+
+        let style = $('#nailStyle').val();
+
+        let message = $('#message').val().trim();
+
+        if (!name || !phone || !service || !date || !time) {
+
+            alert('Please complete all required fields.');
+
+            return;
+
+        }
+
+        let bookingMessage =
+            "Hello ARB Salon! 💅\n\n" +
+            "I would like to book an appointment.\n\n" +
+            "👤 Name: " + name + "\n" +
+            "📞 Phone: " + phone + "\n" +
+            "💅 Service: " + service + "\n" +
+            "📅 Date: " + date + "\n" +
+            "⏰ Time: " + time + "\n" +
+            "✨ Nail Style: " + style + "\n" +
+            "📝 Notes: " + (message || "None") + "\n\n" +
+            "Please confirm my appointment and the final price. Thank you!";
+
+        let whatsappURL =
+            "https://wa.me/9779878766534?text=" +
+            encodeURIComponent(bookingMessage);
+
+        window.open(whatsappURL, '_blank');
+
+    });
+
+});
+
+/* =========================================
+   GALLERY LIGHTBOX
+========================================= */
+
+$(document).ready(function() {
+
+    $('.gallery-item img').click(function() {
+
+        let imageSource = $(this).attr('src');
+
+        $('.lightbox img').attr('src', imageSource);
+
+        $('.lightbox').css('display', 'flex').hide().fadeIn(300);
+
+    });
+
+    $('.lightbox-close').click(function() {
+
+        $('.lightbox').fadeOut(300);
+
+    });
+
+    $('.lightbox').click(function(event) {
+
+        if ($(event.target).hasClass('lightbox')) {
+
+            $(this).fadeOut(300);
+
+        }
+
+    });
+
+});
+
+/* =========================================
+   SCROLL TO TOP
+========================================= */
+
+$(window).scroll(function() {
+
+    if ($(this).scrollTop() > 400) {
+
+        $('.scroll-top').fadeIn();
+
+    } else {
+
+        $('.scroll-top').fadeOut();
+
+    }
+
+});
+
+$('.scroll-top').click(function() {
+
+    $('html, body').animate({
+
+        scrollTop: 0
+
+    }, 700);
+
+});
+
+/* =========================================
+   SMOOTH SCROLL
+========================================= */
+
+$('a[href^="#"]').not('[href="#"]').click(function(event) {
+
+    let target = $(this).attr('href');
+
+    if ($(target).length) {
+
+        event.preventDefault();
+
+        $('html, body').animate({
+
+            scrollTop: $(target).offset().top - 80
+
+        }, 700);
+
+    }
+
+});
+
+/* =========================================
+   SERVICE CARD HOVER EFFECT
+========================================= */
+
+$('.service-card').hover(
+
+    function() {
+
+        $(this).find('.book-link').css({
+
+            'letter-spacing': '2px'
+
+        });
+
+    },
+
+    function() {
+
+        $(this).find('.book-link').css({
+
+            'letter-spacing': '1px'
+
+        });
+
+    }
+
+);
+
+/* =========================================
+   IMAGE LAZY LOADING
+========================================= */
+
+$(document).ready(function() {
+
+    $('img').each(function() {
+
+        $(this).attr('loading', 'lazy');
+
+    });
+
+});
+
+/* =========================================
+   PREVENT EMPTY EXTERNAL LINKS
+========================================= */
+
+$(document).ready(function() {
+
+    $('a[target="_blank"]').attr('rel', 'noopener noreferrer');
+
+});
+
+/* =========================================
+   CURRENT YEAR
+========================================= */
+
+$(document).ready(function() {
+
+    let currentYear = new Date().getFullYear();
+
+    $('.copyright').html(
+
+        '© ' + currentYear +
+        ' ARB Salon. All Rights Reserved.<br><br>' +
+        'Made with ♡ for beautiful nails.'
+
+    );
+
+});
+
+/* =========================================
+   RESPONSIVE MENU RESET
+========================================= */
+
+$(window).resize(function() {
+
+    if ($(window).width() > 768) {
+
+        $('.nav-links').removeAttr('style');
+
+        $('.menu-toggle i')
+            .removeClass('fa-times')
+            .addClass('fa-bars');
+
+    }
+
+});
+
+/* =========================================
+   END OF ARB SALON WEBSITE
+========================================= */
+
+</script>
+
+</body>
+</html>
